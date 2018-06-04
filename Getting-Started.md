@@ -1,4 +1,3 @@
-# Getting started
 ​
 ## There are two main ways to get started.
 
