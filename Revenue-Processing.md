@@ -7,9 +7,23 @@ RouteTech uses a five stage algorithm to calculate the revenue distribution.
 * Day counts and various averages are computed.
 
 ## Step 2: Deductions/Adjustments
+There are 2 main methods the gross collected is affected, deductions and adjustments.  
 
-* Standard deductions are excluded from the gross collected amount.
-* Regular adjustments are deducted from the gross collected amount.
+### Standard Deductions
+Standard deductions are excluded from the gross collected amount.
+* Refunds
+* Test money.
+
+### Adjustments
+The adjustments processor is capable of much more complex calculations that affect the gross amount.
+Adjustments are deductions that apply under certain conditions. Adjustments have a frequency and a calculation method. Frequencies are by collection, day, month etc. whereas the methods are by activity.
+
+For example, 
+* an amount is deducted per collection as a collection fee. 
+* an amount is deducted per year for annual taxes
+* a percentage of gross is deducted for coin processing
+* service calls are deducted
+* an amount per machine per day.
 
 ## Step 3: Calculation
 
